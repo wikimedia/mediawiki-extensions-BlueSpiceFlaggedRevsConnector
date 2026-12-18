@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bs-flaggedrevsconnector-history-row-fr-info": "جائزہ گھدا ڳیا: $1 $2 $3",
 	"bs-flaggedrevsconnector-statistics-report-flagged-pages-axis-stable": "منظور تھیا ہویا",
 	"bs-flaggedrevsconnector-statistics-report-flagged-pages-axis-draft": "ڈرافٹ"
 }
